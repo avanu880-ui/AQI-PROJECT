@@ -1,0 +1,128 @@
+Season,state,aqi_value
+Monsoon,Andaman and Nicobar Islands,69.9090909090909
+Monsoon,Andhra Pradesh,58.67480008201763
+Monsoon,Arunachal Pradesh,32.351351351351354
+Monsoon,Assam,55.89676796912687
+Monsoon,Bihar,86.34551591128255
+Monsoon,Chandigarh,82.32900432900433
+Monsoon,Chhattisgarh,51.49278062412669
+Monsoon,Delhi,121.83510428964975
+Monsoon,Gujarat,78.96191489361702
+Monsoon,Haryana,96.97756246812851
+Monsoon,Himachal Pradesh,116.4986301369863
+Monsoon,Jammu and Kashmir,73.52631578947368
+Monsoon,Jharkhand,109.59250585480093
+Monsoon,Karnataka,47.16468967628377
+Monsoon,Kerala,54.785457163426926
+Monsoon,Madhya Pradesh,66.22240362811792
+Monsoon,Maharashtra,59.80287882437967
+Monsoon,Manipur,84.09385113268608
+Monsoon,Meghalaya,28.932960893854748
+Monsoon,Mizoram,24.616666666666667
+Monsoon,Nagaland,51.106753812636164
+Monsoon,Odisha,72.49819121447028
+Monsoon,Puducherry,50.20594479830149
+Monsoon,Punjab,84.3604091456077
+Monsoon,Rajasthan,91.28306569343066
+Monsoon,Sikkim,37.40350877192982
+Monsoon,Tamil Nadu,60.57330726852675
+Monsoon,Telangana,54.179151803408644
+Monsoon,Tripura,52.239754098360656
+Monsoon,Uttar Pradesh,88.03160949321173
+Monsoon,Uttarakhand,61.86049543676663
+Monsoon,West Bengal,59.18029657906328
+post Monsoon,Andhra Pradesh,87.08915753683415
+post Monsoon,Arunachal Pradesh,55.94565217391305
+post Monsoon,Assam,78.14711729622266
+post Monsoon,Bihar,185.3072331460674
+post Monsoon,Chandigarh,144.92196007259528
+post Monsoon,Chhattisgarh,88.51917680074837
+post Monsoon,Delhi,288.1442307692308
+post Monsoon,Gujarat,141.95587611370385
+post Monsoon,Haryana,214.10509031198686
+post Monsoon,Himachal Pradesh,184.85798816568047
+post Monsoon,Jammu and Kashmir,89.14388489208633
+post Monsoon,Jharkhand,187.25806451612902
+post Monsoon,Karnataka,68.56644609870416
+post Monsoon,Kerala,63.39343482397717
+post Monsoon,Madhya Pradesh,143.32878840179495
+post Monsoon,Maharashtra,124.92147474263825
+post Monsoon,Manipur,114.98952879581152
+post Monsoon,Meghalaya,38.204861111111114
+post Monsoon,Mizoram,33.04132231404959
+post Monsoon,Nagaland,69.68122270742359
+post Monsoon,Odisha,125.78925428439092
+post Monsoon,Puducherry,62.03493449781659
+post Monsoon,Punjab,162.53215339233037
+post Monsoon,Rajasthan,160.53590537876656
+post Monsoon,Sikkim,41.718120805369125
+post Monsoon,Tamil Nadu,69.64807748752568
+post Monsoon,Telangana,99.60966875559535
+post Monsoon,Tripura,124.17735849056604
+post Monsoon,Uttar Pradesh,215.55737704918033
+post Monsoon,Uttarakhand,99.1108108108108
+post Monsoon,West Bengal,127.77496757457847
+summer,Andaman and Nicobar Islands,58.24242424242424
+summer,Andhra Pradesh,73.80127108286483
+summer,Arunachal Pradesh,68.67156862745098
+summer,Assam,101.93895966029724
+summer,Bihar,149.94234531040874
+summer,Chandigarh,118.10714285714286
+summer,Chhattisgarh,80.97189796800691
+summer,Delhi,195.86958934517205
+summer,Gujarat,115.3114237205918
+summer,Haryana,145.4633119042341
+summer,Himachal Pradesh,153.31896551724137
+summer,Jammu and Kashmir,66.53017241379311
+summer,Jharkhand,142.46605504587157
+summer,Karnataka,70.79904700815541
+summer,Kerala,67.76455026455027
+summer,Madhya Pradesh,116.02298130157735
+summer,Maharashtra,107.35290271016494
+summer,Manipur,101.36569579288026
+summer,Meghalaya,76.68
+summer,Mizoram,63.707070707070706
+summer,Nagaland,99.67268041237114
+summer,Odisha,121.18211231800323
+summer,Puducherry,47.99303944315545
+summer,Punjab,107.84216376435717
+summer,Rajasthan,131.46167711598747
+summer,Sikkim,67.72052401746726
+summer,Tamil Nadu,66.74803699179898
+summer,Telangana,94.87223451327434
+summer,Tripura,121.38311688311688
+summer,Uttar Pradesh,145.59436343241728
+summer,Uttarakhand,87.62045760430686
+summer,West Bengal,102.44361721445433
+winter,Andaman and Nicobar Islands,67.28571428571429
+winter,Andhra Pradesh,110.86865450961065
+winter,Arunachal Pradesh,79.18518518518519
+winter,Assam,164.2568493150685
+winter,Bihar,242.54692113032476
+winter,Chandigarh,164.43308270676692
+winter,Chhattisgarh,93.90530697190427
+winter,Delhi,295.4477149496514
+winter,Gujarat,147.666142557652
+winter,Haryana,190.57807749278865
+winter,Himachal Pradesh,215.9407114624506
+winter,Jammu and Kashmir,111.80952380952381
+winter,Jharkhand,170.90485829959513
+winter,Karnataka,78.92130739852563
+winter,Kerala,83.28092702787347
+winter,Madhya Pradesh,143.92042123547932
+winter,Maharashtra,140.45471757652257
+winter,Manipur,112.62108262108262
+winter,Meghalaya,71.54933333333334
+winter,Mizoram,53.39140811455847
+winter,Nagaland,95.9164677804296
+winter,Odisha,169.362223268959
+winter,Puducherry,67.80299251870325
+winter,Punjab,131.4896373056995
+winter,Rajasthan,158.28823147547064
+winter,Sikkim,68.35436893203884
+winter,Tamil Nadu,84.02267962645321
+winter,Telangana,115.79381443298969
+winter,Tripura,203.26829268292684
+winter,Uttar Pradesh,204.72274334922344
+winter,Uttarakhand,111.65270506108203
+winter,West Bengal,196.4762954796031
